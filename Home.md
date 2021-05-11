@@ -1,1 +1,1 @@
-[[/documentation/documentation.png|alt=UML Diagram]]
+[[/images/documentation.png|alt=UML Diagram]]
