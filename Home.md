@@ -1,1 +1,0 @@
-`<blockquote class="imgur-embed-pub" lang="en" data-id="a/c6aPgkv" data-context="false" ><a href="//imgur.com/a/c6aPgkv"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
