@@ -1,1 +1,1 @@
-[[images/documentation.png]]
+![](images/documentation.png)
