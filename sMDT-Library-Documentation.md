@@ -6,16 +6,16 @@
 
   * [data](https://github.com/dravinflores/smdt/wiki/data-package)
 
-  * [station](https://github.com/dravinflores/smdt/wiki/station)
+    * [station](https://github.com/dravinflores/smdt/wiki/station)
 
-  * [swage](https://github.com/dravinflores/smdt/wiki/swage)
+    * [swage](https://github.com/dravinflores/smdt/wiki/swage)
 
-  * [tension](https://github.com/dravinflores/smdt/wiki/sension)
+    * [tension](https://github.com/dravinflores/smdt/wiki/sension)
 
-  * [leak](https://github.com/dravinflores/smdt/wiki/leak)
+    * [leak](https://github.com/dravinflores/smdt/wiki/leak)
 
-  * [darkcurrent](https://github.com/dravinflores/smdt/wiki/darkcurrent)
+    * [darkcurrent](https://github.com/dravinflores/smdt/wiki/darkcurrent)
+ 
+    * [record](https://github.com/dravinflores/smdt/wiki/record)
 
-  * [record](https://github.com/dravinflores/smdt/wiki/record)
-
-* [legacy support](https://github.com/dravinflores/smdt/wiki/Legacy-Support)
+  * [legacy support](https://github.com/dravinflores/smdt/wiki/Legacy-Support)
