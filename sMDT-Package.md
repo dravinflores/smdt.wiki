@@ -1,1 +1,0 @@
-This is the page about the sMDT python package
